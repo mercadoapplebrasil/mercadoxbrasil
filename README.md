@@ -30,5 +30,6 @@ Nunca edite o `index.html` nem o `assets/app.<hash>.js` na mão: o build escreve
 ## O que protege o site
 
 - O nome do JavaScript muda quando o conteúdo muda, então ninguém fica com versão velha em cache.
-- A página só aceita script, fonte e conexão do próprio site (Content-Security-Policy).
+- A página só aceita script e fonte do próprio site (Content-Security-Policy). Conexão de fora, só com o serviço de notificações (script.google.com), e só quando a pessoa ativa as notificações.
 - O pedido fica só no aparelho do cliente; nada vai pra servidor nenhum.
+- Menu ☰ e notificações (10/12/2026): `menu.js` e `notificacoes.js` são gerados pelos scripts comuns dos sites (Bolaoloteca, `fonte/menu_lateral.py` e `fonte/ntfcfg.py`, site `mercadox`), e o `sw.js`/`aviso.json` também. Para mandar uma notificação: `aviso.json` com `id` novo, `titulo`, `texto`, `url` e `tipo` "novidade", e publicar.
