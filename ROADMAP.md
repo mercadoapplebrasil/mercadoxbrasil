@@ -11,9 +11,10 @@ Atualizado em 09/12/2026. Rotina e padrões dos sites: ver PADRAO.md no reposit�
 - [x] Publicado no GitHub Pages (09/12, 23h07) e DNS na Cloudflare, conta padrão, zona com dolly/zac (09/12, 23h14): 4 registros A do GitHub Pages e CNAME www → mercadoapplebrasil.github.io, todos "Somente DNS"; TXT "v=spf1 -all" e _dmarc "v=DMARC1; p=reject" (a loja não usa e-mail neste domínio)
 - [x] Certificado emitido e Enforce HTTPS ligado no GitHub Pages: site no ar em https://mercadoxbrasil.com.br (09/12, 23h25)
 - [x] Link de volta no rodapé do mercadoapplebrasil.com.br: "Procurando outras marcas?" (09/12)
+- [x] Search Console (conta lucasgvilela@gmail.com): propriedade "Prefixo do URL" verificada sozinha pelo arquivo HTML e sitemap.xml enviado (09/12). Não apagar o google5dd4744fd3b29297.html
+- [x] Garmin saiu do site da Mercado Apple e fica só aqui (09/12)
 
 ## Próximos (em ordem)
-- [ ] Search Console (conta lucasgvilela@gmail.com): propriedade "Prefixo do URL" e envio do sitemap
 - [ ] Levar a configuração de tools/paginas.py pro paginas_apoio.py do Bolaoloteca, junto dos outros sites
 
 ## Decisões do Vila (antes de divulgar)
