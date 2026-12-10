@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "Mercado X Brasil",
+  "short_name": "Mercado X",
+  "description": "Samsung, Xiaomi, Garmin, DJI e JBL novos e lacrados, em Pirassununga. Monte seu orçamento e receba no WhatsApp.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "categories": [
+    "shopping"
+  ],
+  "icons": [
+    {
+      "src": "img/w/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/w/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "img/w/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
