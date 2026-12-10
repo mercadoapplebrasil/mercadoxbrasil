@@ -8,11 +8,11 @@ Atualizado em 09/12/2026. Rotina e padrões dos sites: ver PADRAO.md no reposit�
 - [x] 1ª versão (09/12): abertura com atalhos por marca, destaques do briefing em abas, montador com as 12 categorias e 68 linhas do briefing, mensagem pronta pro WhatsApp, Pix ou cartão (maquininha antes do link), versão nacional marcada, loja aberta ou fechada, dúvidas e caminho pra Mercado Apple no rodapé
 - [x] Padrão dos sites: claro por padrão e escuro pelo botão do rodapé, botão atualizar no modo app, favicon e ícones, manifest completo, og/twitter, JSON-LD (loja, site e perguntas), Privacidade e 404, robots, sitemap e arquivo do Search Console
 - [x] Acessibilidade conferida (axe) nos dois modos de cor, em 390 e 1440 px: sem violação. Topo conferido no modo app em 320, 375, 390 e 430 px
+- [x] Publicado no GitHub Pages (09/12, 23h07) e DNS na Cloudflare, conta padrão, zona com dolly/zac (09/12, 23h14): 4 registros A do GitHub Pages e CNAME www → mercadoapplebrasil.github.io, todos "Somente DNS"; TXT "v=spf1 -all" e _dmarc "v=DMARC1; p=reject" (a loja não usa e-mail neste domínio)
 
 ## Próximos (em ordem)
-- [ ] DNS na Cloudflare: 4 registros A do GitHub Pages e CNAME www, em "Somente DNS" até o HTTPS sair; depois Enforce HTTPS no GitHub
-- [ ] E-mail: TXT "v=spf1 -all" e _dmarc "v=DMARC1; p=reject", se a loja não for usar e-mail nesse domínio
-- [ ] Link de volta no rodapé do mercadoapplebrasil.com.br ("procurando outras marcas?")
+- [ ] Enforce HTTPS no GitHub (Settings › Pages) assim que o certificado do domínio sair
+- [ ] Link de volta no rodapé do mercadoapplebrasil.com.br ("Procurando outras marcas?"): commit pronto, publicar quando o HTTPS daqui estiver no ar
 - [ ] Search Console: propriedade "Prefixo do URL" e envio do sitemap
 - [ ] Levar a configuração de tools/paginas.py pro paginas_apoio.py do Bolaoloteca, junto dos outros sites
 
