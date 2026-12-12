@@ -18,13 +18,13 @@ CONFIG = dict(
     dark=dict(bg="#000000", card="#151619", ink="#f4f4f6", mute="#a2a3ab", line="#2b2c31", ac="#ff8a5c", hb="#000000", hi="#f4f4f6", fb="#151619", fi="#f4f4f6", btn="#ff6a2b", btni="#000000"),
     fonts="self", disp="Archivo", body="Archivo", dispcase=False,
     desc="O que o site da Mercado X Brasil guarda no seu navegador e quais serviços de terceiros ele usa.",
-    lead="O site da Mercado X Brasil não pede cadastro, não envia formulários e não usa cookies de rastreamento nem ferramentas de análise ou de anúncios.",
+    lead="O site da Mercado X Brasil não pede cadastro, não envia formulários e não usa cookies de rastreamento nem anúncios.",
     secs=[
         "<h2>O que fica no seu navegador</h2><p>Três coisas, guardadas só no seu aparelho: o tema (claro ou escuro), se os sons do site estão ligados e o pedido que você está montando (os produtos, a forma de pagamento e o nome que você digitar), pra nada se perder se você sair e voltar. Nada disso é enviado pra ninguém. Pra apagar o pedido, toque em Limpar pedido; pra apagar tudo, limpe os dados do site nas configurações do navegador.</p>",
         "<h2>Montador de orçamento</h2><p>O site não envia nem guarda o seu pedido em nenhum servidor. A mensagem só sai quando você toca em Enviar pelo WhatsApp: ela vai pra loja pelo WhatsApp, e o que acontece depois segue as regras dele.</p>",
         "<h2>Notificações (opcional)</h2><p>Só começam se você tocar em ativar, em Menu › Notificações. Elas avisam sobre as novidades da loja: lançamentos e produtos que chegaram. Para entregar, o seu navegador manda ao serviço do site (um script do Google Apps Script) o endereço de entrega do aparelho e os tipos que você escolheu; as escolhas ficam guardadas também no seu aparelho. Não guardamos nome, telefone, e-mail nem localização. Para parar, toque em Desligar neste aparelho, no mesmo lugar.</p>",
         "<h2>Serviços de terceiros</h2><ul>"
-        "<li><b>Hospedagem:</b> o site fica no GitHub Pages. Como em qualquer hospedagem, o GitHub recebe seu endereço IP e dados técnicos do acesso.</li>"
+        "<li><b>Hospedagem:</b> o site fica no GitHub Pages. Como em qualquer hospedagem, o GitHub recebe seu endereço IP e dados técnicos do acesso.</li><li><b>Contagem de visitas:</b> o site usa o Cloudflare Web Analytics para contar visitas, páginas abertas e de onde o acesso veio. Ele não usa cookies e não identifica quem você é; a Cloudflare recebe seu endereço IP e dados técnicos do acesso.</li>"
         "<li><b>Links:</b> WhatsApp, Google Maps, Waze e o site da Mercado Apple Brasil só abrem quando você toca neles e seguem as regras próprias.</li>"
         "<li><b>Fontes de letra:</b> ficam no próprio site, então nenhuma empresa recebe seu IP por causa delas.</li></ul>",
         "<h2>Seus dados</h2><p>O site não guarda dados seus fora do seu aparelho. Pra tirar dúvidas ou pedir que apaguem uma conversa, fale com a loja pelo WhatsApp.</p>",
